@@ -1,3 +1,3 @@
-Welcome to the Aex wiki!
+Welcome to the NEXT wiki!
 
 under construction.
